@@ -42,7 +42,7 @@ This project is a machine learning classification task using the mushroom datase
 1. Clone the repository:
 
    ```bash
-   git clone https://github.com/YOUR_USERNAME/mushroom-classification.git
+   git clone https://github.com/knoushifar/mushroom-classification.git
    cd mushroom-classification
    ```
 2. Install dependencies:
